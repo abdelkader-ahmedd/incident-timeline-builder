@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incident-timeline-builder"
+version = "0.1.0"
+description = "Merge CSV/JSON security events into a deduplicated, UTC-normalised incident timeline with gap and burst detection."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abdelkader Ahmed" }]
+requires-python = ">=3.11"
+keywords = ["incident-response", "timeline", "security", "logs", "forensics"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+incident-timeline = "incident_timeline.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/abdelkader-ahmedd/incident-timeline-builder"
+
+[tool.setuptools.packages.find]
+where = ["src"]

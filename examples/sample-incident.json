@@ -1,0 +1,42 @@
+{
+    "events": [
+        {
+            "category": "malware_quarantined",
+            "description": "EDR quarantined a suspicious executable in the Downloads folder",
+            "hostname": "workstation-07",
+            "id": "edr-export-copy-99",
+            "level": "high",
+            "source": "edr",
+            "ts": "2026-01-15T11:30:00+02:00",
+            "user": ""
+        },
+        {
+            "category": "suspicious_domain",
+            "description": "DNS query for a newly registered domain from workstation-07",
+            "hostname": "workstation-07",
+            "id": "dns-6001",
+            "level": "medium",
+            "source": "dns",
+            "ts": "2026-01-15T09:52:00Z",
+            "user": ""
+        },
+        {
+            "category": "password_reset",
+            "description": "Password reset completed for admin after the VPN incident",
+            "hostname": "identity-provider",
+            "id": "idp-7001",
+            "level": "info",
+            "source": "identity",
+            "ts": "2026-01-15T12:00:00+02:00",
+            "user": "admin"
+        },
+        {
+            "category": "suspicious_domain",
+            "description": "Record with no timestamp that must be skipped with a warning",
+            "hostname": "workstation-07",
+            "id": "dns-bad",
+            "level": "medium",
+            "source": "dns"
+        }
+    ]
+}

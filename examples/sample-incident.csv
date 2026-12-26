@@ -1,0 +1,17 @@
+timestamp,source,event_type,severity,actor,host,message,event_id
+2026-01-15T09:30:00Z,edr,malware_quarantined,high,,workstation-07,EDR quarantined a suspicious executable in the Downloads folder,edr-1001
+2026-01-15T08:05:00+02:00,auth,failed_login,medium,alice,vpn-gateway,Failed VPN login for alice,auth-2001
+2026-01-15 06:10:00,auth,failed_login,low,alice,vpn-gateway,Failed VPN login for alice (second attempt),auth-2002
+2026-01-15T06:00:00Z,firewall,port_scan,low,203.0.113.10,edge-fw-01,Port scan detected from a documentation-range address,fw-3001
+2026-01-15T07:00:00Z,auth,failed_login,medium,admin,vpn-gateway,Failed VPN login for admin (attempt 1),auth-2101
+2026-01-15T07:01:00Z,auth,failed_login,medium,admin,vpn-gateway,Failed VPN login for admin (attempt 2),auth-2102
+2026-01-15T07:02:00Z,auth,failed_login,medium,admin,vpn-gateway,Failed VPN login for admin (attempt 3),auth-2103
+2026-01-15T07:03:00Z,auth,failed_login,medium,admin,vpn-gateway,Failed VPN login for admin (attempt 4),auth-2104
+2026-01-15T07:04:00Z,auth,failed_login,high,admin,vpn-gateway,Failed VPN login for admin (attempt 5),auth-2105
+2026-01-15T07:06:00Z,auth,successful_login,high,admin,vpn-gateway,Successful VPN login for admin after repeated failures,auth-2106
+2026-01-15T08:05:00+02:00,auth,failed_login,medium,alice,vpn-gateway,Failed VPN login for alice,auth-2001
+not-a-timestamp,auth,failed_login,medium,alice,vpn-gateway,Row with a broken timestamp that must be skipped with a warning,auth-bad
+2026-01-15T06:11:00Z,auth,successful_login,info,alice,vpn-gateway,Successful VPN login for alice,auth-2003
+2026-01-15T09:45:00Z,proxy,outbound_connection,medium,,workstation-07,Outbound connection to an uncategorised external host,proxy-4001
+2026-01-15T10:15:00Z,ticketing,containment_started,info,soc-analyst,workstation-07,Analyst opened containment for workstation-07,ticket-5001
+2026-01-15T10:40:00Z,edr,host_isolated,info,soc-analyst,workstation-07,Workstation-07 isolated from the network by EDR,edr-1002
